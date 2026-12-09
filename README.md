@@ -14,9 +14,15 @@ npm run build
 npm run preview
 ```
 
+## Deploy on GitHub Pages
+
+In the repository's **Settings → Pages**, select **GitHub Actions** as the publishing source. Push to `main` or run **Deploy to GitHub Pages** from the Actions tab to test, build and deploy the site.
+
+The Pages build uses `/claritycare-gtm-demo/` as its base path. The local Vite server and preview use that path too.
+
 ## Deploy on Vercel
 
-Import the repository or upload the project, select the Vite preset, and use `npm run build` with `dist` as the output directory. No credentials, environment variables, runtime API, or rewrite rules are required. Workspace navigation uses URL fragments.
+Import the repository or upload the project, select the Vite preset, and use `npm run build -- --base=/` with `dist` as the output directory. No credentials, environment variables, runtime API, or rewrite rules are required. Workspace navigation uses URL fragments.
 
 ## Model and assumptions
 
